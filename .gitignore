@@ -1,0 +1,19 @@
+# File cá nhân và dữ liệu chỉ dùng trên từng máy.
+.env
+.env.*
+!.env.example
+config/database.local.php
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+*:Zone.Identifier
+
+# Không đưa bản sao lưu database hoặc gói đóng sẵn lên repository.
+database/backups/
+database/*backup*.sql
+*.sql.gz
+*.zip
+*.log
+*.tmp

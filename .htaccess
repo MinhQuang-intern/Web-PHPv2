@@ -1,0 +1,5 @@
+Options -Indexes
+RedirectMatch 403 ^/nha-cung-cap/(config|includes|database|docs|scripts|tests)/
+<FilesMatch "\.(md|sql|json|log|zip)$">
+    Require all denied
+</FilesMatch>
